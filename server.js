@@ -3,7 +3,7 @@ const app = express();
 const port = process.env.PORT || 3000;
 app.get('/', (req, res) => {
 res.send(`
-<h1>Bienvenue mem Arij Benamor sur mon site Node.js hébergé sur le Cloud</h1>
+<h1>Version 2 : application mise à jour sur le Cloud </h1>
 <p>Nom : mohamed slimen</p>
 <p>Déploiement réalisé avec GitHub et Render et chatgpt </p>
 `);
